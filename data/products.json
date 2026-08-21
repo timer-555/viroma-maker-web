@@ -1,0 +1,142 @@
+{
+  "products": [
+    {
+      "id": "amor-infinito",
+      "section": "portarretratos",
+      "name": "Amor Infinito",
+      "description": "Símbolo de unión eterna con espacio para tu foto favorita.",
+      "price": "$5.00",
+      "gallery": [
+        "img/infinito.jpg"
+      ],
+      "whatsappText": "Quiero el Amor Infinito",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "collage-corazon",
+      "section": "portarretratos",
+      "name": "Collage Corazón",
+      "description": "Múltiples recuerdos enmarcados en la forma del amor.",
+      "price": "$5.00",
+      "gallery": [
+        "img/portarretrato-collage-corazon.jpg"
+      ],
+      "whatsappText": "Quiero el Collage Corazón",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "torre-corazones",
+      "section": "portarretratos",
+      "name": "Torre de Corazones",
+      "description": "Diseño vertical moderno con detalles calados de alta precisión.",
+      "price": "$4.00",
+      "gallery": [
+        "img/portarretrato-torre-corazones.jpg"
+      ],
+      "whatsappText": "Quiero la Torre de Corazones",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "love",
+      "section": "portarretratos",
+      "name": "Portarretrato LOVE",
+      "description": "Tipografía elegante en 3D para resaltar momentos especiales.",
+      "price": "$5.00",
+      "gallery": [
+        "img/portarretrato-love.jpg"
+      ],
+      "whatsappText": "Quiero el Portarretrato LOVE",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "marco-familia",
+      "section": "portarretratos",
+      "name": "Marco Familia",
+      "description": "La calidez del hogar representada en un marco de alta calidad.",
+      "price": "$5.00",
+      "gallery": [
+        "img/marco-familia.jpg"
+      ],
+      "whatsappText": "Quiero el Marco Familia",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "corazon-circular",
+      "section": "portarretratos",
+      "name": "Corazón Circular",
+      "description": "Diseño vanguardista que combina curvas perfectas y minimalismo.",
+      "price": "$4.00",
+      "gallery": [
+        "img/portarretrato-circular.jpg"
+      ],
+      "whatsappText": "Quiero el Corazón Circular",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "love-giratorio",
+      "section": "portarretratos",
+      "name": "Love Giratorio",
+      "description": "Marco interactivo con movimiento suave y base reforzada.",
+      "price": "$3.50",
+      "gallery": [
+        "img/portarretrato-giratorio.jpg"
+      ],
+      "whatsappText": "Quiero el Love Giratorio",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "cake-topper-pro",
+      "section": "cumpleanos",
+      "name": "Cake Topper Pro",
+      "description": "Personalización total para el centro de tu pastel.",
+      "price": "$2.00 c/u",
+      "gallery": [
+        "img/portada-1.jpg",
+        "img/topper-2.jpg",
+        "img/cumple-2.jpg",
+        "img/topper-3.jpg"
+      ],
+      "whatsappText": "Quiero Toppers",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "pack-cumpleanos",
+      "section": "cumpleanos",
+      "name": "Pack Cumpleaños",
+      "description": "Todo lo necesario para una decoración temática impactante.",
+      "price": "$10.00",
+      "gallery": [
+        "img/cumple-1.jpg",
+        "img/cumple-3.jpg",
+        "img/cumple-7.jpg"
+      ],
+      "whatsappText": "Quiero Pack Cumple",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "nombres-3d",
+      "section": "cumpleanos",
+      "name": "Nombres 3D",
+      "description": "Letras corpóreas de alta gama para mesas o paredes.",
+      "price": "$7.00",
+      "gallery": [
+        "img/nombre-1.jpg",
+        "img/nombre-2.jpg",
+        "img/nombre-4.jpg",
+        "img/nombre-3.jpg"
+      ],
+      "whatsappText": "Quiero un Nombre",
+      "active": true,
+      "seasons": []
+    }
+  ]
+}

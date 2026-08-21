@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viroma Maker - Tienda Oficial</title>
+    <meta name="description" content="Viroma Maker: portarretratos, decoración de cumpleaños y regalos personalizados hechos a mano en Manta, Ecuador. Pide por WhatsApp.">
+    <meta name="theme-color" content="#121212">
+
+    <!-- Open Graph (vista previa al compartir en WhatsApp/redes) -->
+    <meta property="og:title" content="Viroma Maker - Tienda Oficial">
+    <meta property="og:description" content="Diseños personalizados de alto nivel: portarretratos, decoración de cumpleaños y más. Manta, Ecuador.">
+    <meta property="og:image" content="https://viromaker-oficial.netlify.app/img/portada-1.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://viromaker-oficial.netlify.app/">
+
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="apple-touch-icon" href="img/logo.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" onclick="closeLightbox()">
+        <span class="absolute top-6 right-6 text-white text-3xl cursor-pointer hover:text-gold transition"><i class="fas fa-times"></i></span>
+        <img id="lightbox-img" src="" alt="Vista Previa">
+    </div>
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-black/95 backdrop-blur-md text-white py-4 px-6 border-b border-gold/20">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="showSection('home')">
+                <img data-logo src="img/logo.png" alt="Logo" class="h-10 w-10 rounded-full border border-gold object-cover">
+                <span data-business-name class="font-extrabold tracking-tighter text-xl text-white text-nowrap">VIROMA MAKER</span>
+            </div>
+            <div id="nav-links" class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em]"></div>
+            <div class="flex items-center gap-4">
+                <a data-whatsapp-link href="#" target="_blank" class="gold-text text-xl hover:scale-110 transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN: INICIO -->
+    <section id="section-home" class="visible-section">
+        <header class="bg-black text-white py-24 px-6 text-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-30 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+            <div class="relative z-10 max-w-4xl mx-auto">
+                <h1 data-hero-title class="serif text-5xl md:text-7xl mb-4 tracking-tight">Catálogo 2026</h1>
+                <p data-hero-subtitle class="text-gold uppercase tracking-[0.4em] text-[10px] font-semibold mb-6"></p>
+                <div class="w-16 h-1 gold-bg mx-auto"></div>
+            </div>
+        </header>
+
+        <div class="max-w-6xl mx-auto px-6 py-16">
+            <div id="home-categories" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="loading-placeholder col-span-full">Cargando catálogo...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aquí app.js inyecta una <section> por cada categoría activa, y sus vistas de detalle -->
+    <div id="dynamic-sections"></div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16 px-6 mt-16 border-t-2 border-gold/30 text-center">
+        <div class="max-w-6xl mx-auto">
+            <h4 data-business-name class="serif text-2xl mb-4 gold-text text-nowrap">Viroma Maker</h4>
+            <div class="inline-block p-2 bg-white rounded-lg mb-6">
+                <img data-qr src="img/logo-qr.jpg" alt="QR" class="h-16 w-16">
+            </div>
+            <p data-footer-location class="text-gray-500 text-[10px] uppercase tracking-widest">Manta, Ecuador · 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+    <!-- Netlify Identity: requerido para que el link de invitación/recuperación del panel /admin funcione -->
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <script>
+        if (window.netlifyIdentity) {
+            window.netlifyIdentity.on('init', user => {});
+            window.netlifyIdentity.on('login', () => { window.location.href = '/admin/'; });
+        }
+    </script>
+</body>
+</html>

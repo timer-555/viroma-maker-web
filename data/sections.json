@@ -1,0 +1,22 @@
+{
+  "sections": [
+    {
+      "id": "portarretratos",
+      "name": "Portarretratos",
+      "tagline": "Best Sellers",
+      "heroImage": "img/portarretrato-collage-corazon.jpg",
+      "ctaText": "Explorar Sección",
+      "active": true,
+      "seasons": []
+    },
+    {
+      "id": "cumpleanos",
+      "name": "Cumpleaños",
+      "tagline": "Eventos Especiales",
+      "heroImage": "img/portada-1.jpg",
+      "ctaText": "Ver Detalles",
+      "active": true,
+      "seasons": []
+    }
+  ]
+}

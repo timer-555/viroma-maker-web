@@ -1,0 +1,95 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "img"
+public_folder: "img"
+
+publish_mode: simple
+
+collections:
+  - name: "config"
+    label: "⚙️ Configuración General"
+    files:
+      - name: "config"
+        label: "Configuración del Sitio"
+        file: "data/config.json"
+        fields:
+          - { label: "Nombre del negocio", name: "businessName", widget: "string" }
+          - { label: "Número de WhatsApp (solo números, con código de país, ej: 593984058016)", name: "whatsappNumber", widget: "string" }
+          - { label: "Título principal (Hero)", name: "heroTitle", widget: "string" }
+          - { label: "Subtítulo principal (Hero)", name: "heroSubtitle", widget: "string" }
+          - { label: "Texto del pie de página", name: "footerLocation", widget: "string" }
+          - { label: "Logo", name: "logo", widget: "image" }
+          - { label: "Imagen QR (footer)", name: "qrImage", widget: "image" }
+
+  - name: "sections"
+    label: "📂 Secciones del Catálogo"
+    files:
+      - name: "sections"
+        label: "Secciones"
+        file: "data/sections.json"
+        fields:
+          - label: "Secciones"
+            name: "sections"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - label: "ID único"
+                name: "id"
+                widget: "string"
+                hint: "Solo minúsculas, números y guiones, sin espacios ni tildes. Ej: servilleteros"
+                pattern: ["^[a-z0-9-]+$", "Solo minúsculas, números y guiones, sin espacios ni tildes"]
+              - { label: "Nombre visible", name: "name", widget: "string" }
+              - { label: "Etiqueta pequeña (ej: Best Sellers)", name: "tagline", widget: "string", required: false }
+              - { label: "Imagen destacada (portada de la sección)", name: "heroImage", widget: "image" }
+              - { label: "Texto del botón", name: "ctaText", widget: "string", default: "Ver Detalles" }
+              - { label: "Sección activa (visible en el sitio)", name: "active", widget: "boolean", default: true }
+              - label: "Temporadas en que se muestra (dejar vacío = visible todo el año)"
+                name: "seasons"
+                widget: "list"
+                required: false
+                hint: "Ej: San Valentín del 01-02 al 20-02, Navidad del 01-12 al 31-12. Puedes agregar varias."
+                fields:
+                  - { label: "Desde (MM-DD, ej: 02-01)", name: "start", widget: "string", pattern: ["^\\d{2}-\\d{2}$", "Formato MM-DD, ej: 02-01"] }
+                  - { label: "Hasta (MM-DD, ej: 02-20)", name: "end", widget: "string", pattern: ["^\\d{2}-\\d{2}$", "Formato MM-DD, ej: 02-20"] }
+
+  - name: "products"
+    label: "🛍️ Productos"
+    files:
+      - name: "products"
+        label: "Productos"
+        file: "data/products.json"
+        fields:
+          - label: "Productos"
+            name: "products"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.section}}"
+            fields:
+              - label: "ID único"
+                name: "id"
+                widget: "string"
+                hint: "Solo minúsculas, números y guiones, sin espacios. Ej: servilletero-navideno"
+                pattern: ["^[a-z0-9-]+$", "Solo minúsculas, números y guiones"]
+              - label: "Sección a la que pertenece"
+                name: "section"
+                widget: "string"
+                hint: "Debe coincidir EXACTO con el ID de una sección existente (ej: portarretratos, cumpleanos, servilleteros)"
+              - { label: "Nombre del producto", name: "name", widget: "string" }
+              - { label: "Descripción corta", name: "description", widget: "text" }
+              - { label: "Precio (texto libre, ej: $5.00 o $2.00 c/u)", name: "price", widget: "string" }
+              - label: "Fotos (la primera es la foto principal)"
+                name: "gallery"
+                widget: "list"
+                hint: "Si subes 1 sola foto, el producto se pide directo desde la tarjeta. Si subes 2 o más, se crea una página de detalle con collage."
+                field: { label: "Foto", name: "image", widget: "image" }
+              - { label: "Mensaje pre-cargado al pedir por WhatsApp", name: "whatsappText", widget: "string" }
+              - { label: "Producto activo / en stock (visible en el sitio)", name: "active", widget: "boolean", default: true }
+              - label: "Temporadas en que se muestra (dejar vacío = visible todo el año)"
+                name: "seasons"
+                widget: "list"
+                required: false
+                hint: "Úsalo para productos de temporada. Si lo dejas vacío, solo depende de 'Activo'."
+                fields:
+                  - { label: "Desde (MM-DD, ej: 02-01)", name: "start", widget: "string", pattern: ["^\\d{2}-\\d{2}$", "Formato MM-DD, ej: 02-01"] }
+                  - { label: "Hasta (MM-DD, ej: 02-20)", name: "end", widget: "string", pattern: ["^\\d{2}-\\d{2}$", "Formato MM-DD, ej: 02-20"] }
