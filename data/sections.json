@@ -17,6 +17,14 @@
       "ctaText": "Ver Detalles",
       "active": true,
       "seasons": []
+    },
+    {
+      "ctaText": "Ver Detalles",
+      "active": true,
+      "id": "servilleteros",
+      "name": "Servilleteros",
+      "tagline": "“Pequeño detalle, gran diseño.”",
+      "heroImage": "img/collage_navidad_2.jpeg"
     }
   ]
 }
