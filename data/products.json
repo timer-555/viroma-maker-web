@@ -1,142 +1,154 @@
 {
   "products": [
     {
-      "id": "amor-infinito",
       "section": "portarretratos",
-      "name": "Amor Infinito",
-      "description": "Símbolo de unión eterna con espacio para tu foto favorita.",
+      "active": true,
       "price": "$5.00",
+      "name": "Amor Infinito",
+      "seasons": [],
       "gallery": [
         "img/infinito.jpg"
       ],
-      "whatsappText": "Quiero el Amor Infinito",
-      "active": true,
-      "seasons": []
+      "id": "amor-infinito",
+      "description": "Símbolo de unión eterna con espacio para tu foto favorita.",
+      "whatsappText": "Quiero el Amor Infinito"
     },
     {
-      "id": "collage-corazon",
       "section": "portarretratos",
-      "name": "Collage Corazón",
-      "description": "Múltiples recuerdos enmarcados en la forma del amor.",
+      "active": true,
       "price": "$5.00",
+      "name": "Collage Corazón",
+      "seasons": [],
       "gallery": [
         "img/portarretrato-collage-corazon.jpg"
       ],
-      "whatsappText": "Quiero el Collage Corazón",
-      "active": true,
-      "seasons": []
+      "id": "collage-corazon",
+      "description": "Múltiples recuerdos enmarcados en la forma del amor.",
+      "whatsappText": "Quiero el Collage Corazón"
     },
     {
-      "id": "torre-corazones",
       "section": "portarretratos",
-      "name": "Torre de Corazones",
-      "description": "Diseño vertical moderno con detalles calados de alta precisión.",
+      "active": true,
       "price": "$4.00",
+      "name": "Torre de Corazones",
+      "seasons": [],
       "gallery": [
         "img/portarretrato-torre-corazones.jpg"
       ],
-      "whatsappText": "Quiero la Torre de Corazones",
-      "active": true,
-      "seasons": []
+      "id": "torre-corazones",
+      "description": "Diseño vertical moderno con detalles calados de alta precisión.",
+      "whatsappText": "Quiero la Torre de Corazones"
     },
     {
-      "id": "love",
       "section": "portarretratos",
-      "name": "Portarretrato LOVE",
-      "description": "Tipografía elegante en 3D para resaltar momentos especiales.",
+      "active": true,
       "price": "$5.00",
+      "name": "Portarretrato LOVE",
+      "seasons": [],
       "gallery": [
         "img/portarretrato-love.jpg"
       ],
-      "whatsappText": "Quiero el Portarretrato LOVE",
-      "active": true,
-      "seasons": []
+      "id": "love",
+      "description": "Tipografía elegante en 3D para resaltar momentos especiales.",
+      "whatsappText": "Quiero el Portarretrato LOVE"
     },
     {
-      "id": "marco-familia",
       "section": "portarretratos",
-      "name": "Marco Familia",
-      "description": "La calidez del hogar representada en un marco de alta calidad.",
+      "active": true,
       "price": "$5.00",
+      "name": "Marco Familia",
+      "seasons": [],
       "gallery": [
         "img/marco-familia.jpg"
       ],
-      "whatsappText": "Quiero el Marco Familia",
-      "active": true,
-      "seasons": []
+      "id": "marco-familia",
+      "description": "La calidez del hogar representada en un marco de alta calidad.",
+      "whatsappText": "Quiero el Marco Familia"
     },
     {
-      "id": "corazon-circular",
       "section": "portarretratos",
-      "name": "Corazón Circular",
-      "description": "Diseño vanguardista que combina curvas perfectas y minimalismo.",
+      "active": true,
       "price": "$4.00",
+      "name": "Corazón Circular",
+      "seasons": [],
       "gallery": [
         "img/portarretrato-circular.jpg"
       ],
-      "whatsappText": "Quiero el Corazón Circular",
-      "active": true,
-      "seasons": []
+      "id": "corazon-circular",
+      "description": "Diseño vanguardista que combina curvas perfectas y minimalismo.",
+      "whatsappText": "Quiero el Corazón Circular"
     },
     {
-      "id": "love-giratorio",
       "section": "portarretratos",
-      "name": "Love Giratorio",
-      "description": "Marco interactivo con movimiento suave y base reforzada.",
+      "active": true,
       "price": "$3.50",
+      "name": "Love Giratorio",
+      "seasons": [],
       "gallery": [
         "img/portarretrato-giratorio.jpg"
       ],
-      "whatsappText": "Quiero el Love Giratorio",
-      "active": true,
-      "seasons": []
+      "id": "love-giratorio",
+      "description": "Marco interactivo con movimiento suave y base reforzada.",
+      "whatsappText": "Quiero el Love Giratorio"
     },
     {
-      "id": "cake-topper-pro",
       "section": "cumpleanos",
-      "name": "Cake Topper Pro",
-      "description": "Personalización total para el centro de tu pastel.",
+      "active": true,
       "price": "$2.00 c/u",
+      "name": "Cake Topper Pro",
+      "seasons": [],
       "gallery": [
         "img/portada-1.jpg",
         "img/topper-2.jpg",
         "img/cumple-2.jpg",
         "img/topper-3.jpg"
       ],
-      "whatsappText": "Quiero Toppers",
-      "active": true,
-      "seasons": []
+      "id": "cake-topper-pro",
+      "description": "Personalización total para el centro de tu pastel.",
+      "whatsappText": "Quiero Toppers"
     },
     {
-      "id": "pack-cumpleanos",
       "section": "cumpleanos",
-      "name": "Pack Cumpleaños",
-      "description": "Todo lo necesario para una decoración temática impactante.",
+      "active": true,
       "price": "$10.00",
+      "name": "Pack Cumpleaños",
+      "seasons": [],
       "gallery": [
         "img/cumple-1.jpg",
         "img/cumple-3.jpg",
         "img/cumple-7.jpg"
       ],
-      "whatsappText": "Quiero Pack Cumple",
-      "active": true,
-      "seasons": []
+      "id": "pack-cumpleanos",
+      "description": "Todo lo necesario para una decoración temática impactante.",
+      "whatsappText": "Quiero Pack Cumple"
     },
     {
-      "id": "nombres-3d",
       "section": "cumpleanos",
-      "name": "Nombres 3D",
-      "description": "Letras corpóreas de alta gama para mesas o paredes.",
+      "active": true,
       "price": "$7.00",
+      "name": "Nombres 3D",
+      "seasons": [],
       "gallery": [
         "img/nombre-1.jpg",
         "img/nombre-2.jpg",
         "img/nombre-4.jpg",
         "img/nombre-3.jpg"
       ],
-      "whatsappText": "Quiero un Nombre",
+      "id": "nombres-3d",
+      "description": "Letras corpóreas de alta gama para mesas o paredes.",
+      "whatsappText": "Quiero un Nombre"
+    },
+    {
       "active": true,
-      "seasons": []
+      "id": "campananavidad1",
+      "section": "servilleteros",
+      "name": "Servilletero Campana de Navidad ",
+      "description": "Original servilletero impreso en 3D con diseño de campana navideña. Ideal para decorar tu mesa en Navidad y darle un toque festivo, elegante y diferente a tus celebraciones. Disponible en varios colores.",
+      "price": "Servilletero Campana Navideña ( $3 )",
+      "gallery": [
+        "img/campana_navidad_collage.png"
+      ],
+      "whatsappText": "La navidad a un mensaje de distancia"
     }
   ]
 }
